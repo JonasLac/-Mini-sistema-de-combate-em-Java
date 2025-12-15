@@ -1,0 +1,1 @@
+Desenvolvi um mini-sistema de combate em Java utilizando Programação Orientada a Objetos, aplicando herança, polimorfismo, encapsulamento e sobrescrita de métodos. O projeto utiliza coleções (ArrayList), controle de fluxo, tratamento de exceções e lógica de estado para simular turnos de combate entre personagens com habilidades específicas.
